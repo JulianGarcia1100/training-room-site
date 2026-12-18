@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="theme-color" content="#080b10" />
+    <title>Training Room</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="masthead">
+        <div class="brand">
+          <p class="eyebrow">Your daily training journal</p>
+          <h1>Training Room<span class="brand-dot" aria-hidden="true">.</span></h1>
+          <p class="tagline">Show up. Put in the work. Build on it.</p>
+        </div>
+        <svg class="coastal-mark" viewBox="0 0 220 140" fill="none" aria-hidden="true" focusable="false">
+          <circle cx="153" cy="43" r="24" fill="currentColor" />
+          <path d="M5 83C35 53 60 53 90 83S145 113 175 83S210 63 235 83M5 103C35 73 60 73 90 103S145 133 175 103S210 83 235 103M5 123C35 93 60 93 90 123S145 153 175 123S210 103 235 123" stroke="currentColor" stroke-width="3" />
+        </svg>
+      </div>
+      <nav aria-label="Views">
+        <a href="#/" data-view="day"><span class="nav-index" aria-hidden="true">01</span> Workouts</a>
+        <a href="#/search" data-view="search"><span class="nav-index" aria-hidden="true">02</span> Search</a>
+        <a href="#/results" data-view="results"><span class="nav-index" aria-hidden="true">03</span> Results</a>
+      </nav>
+    </header>
+    <main id="main" tabindex="-1">
+      <div id="view-day"></div>
+      <div id="view-search" hidden></div>
+      <div id="view-results" hidden>
+        <section id="review" class="card review" aria-labelledby="review-title">
+          <h2 id="review-title">After-workout review</h2>
+          <p class="muted">Loading…</p>
+        </section>
+        <h2 class="datahead">Source data</h2>
+        <p id="sources" class="muted">Loading…</p>
+        <details class="card data">
+          <summary><h2>SugarWOD results</h2></summary>
+          <div class="body">
+            <p class="muted">Scores are shown exactly as exported.</p>
+            <div class="scroll">
+              <table id="sugarwod">
+                <thead>
+                  <tr><th>Date</th><th>Workout</th><th>Score</th><th>Type</th><th>RX</th><th>PR</th><th>Notes</th></tr>
+                </thead>
+                <tbody></tbody>
+              </table>
+            </div>
+            <button id="more" class="btn" type="button">Show more</button>
+          </div>
+        </details>
+        <details class="card data">
+          <summary><h2>Garmin activities</h2></summary>
+          <div class="body">
+            <p class="muted">Separate source; not combined with SugarWOD results.</p>
+            <p id="garmin-range" class="muted"></p>
+            <div class="scroll">
+              <table id="garmin">
+                <thead>
+                  <tr><th>Start (local)</th><th>Name</th><th>Type</th><th>Duration</th><th>Distance</th><th>Avg HR (bpm)</th><th>Max HR (bpm)</th><th>Energy (kcal)</th></tr>
+                </thead>
+                <tbody></tbody>
+              </table>
+            </div>
+            <button id="more-garmin" class="btn" type="button">Show more activities</button>
+          </div>
+        </details>
+        <details class="card data">
+          <summary><h2>Garmin daily</h2></summary>
+          <div class="body">
+            <p id="daily-range" class="muted"></p>
+            <div class="scroll">
+              <table id="daily">
+                <thead>
+                  <tr><th>Date</th><th>Steps</th><th>Resting HR (bpm)</th><th>Sleep</th><th>Sleep score</th><th>Body battery</th><th>Stress</th><th>Readiness</th><th>HRV (ms)</th></tr>
+                </thead>
+                <tbody></tbody>
+              </table>
+            </div>
+            <button id="more-daily" class="btn" type="button">Show more days</button>
+          </div>
+        </details>
+      </div>
+    </main>
+    <script src="app.js" type="module"></script>
+  </body>
+</html>
